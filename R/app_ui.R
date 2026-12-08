@@ -15,10 +15,10 @@ app_ui <- function(request) {
       a(id = "skiplink", "Skip to Main Content", href = "#maincontent"),
       nhs_header(),
       br(),
-      div(id = "maincontent"),
       div(
         class = "nhsuk-width-container",
         div(
+          id = "maincontent",
           class = "nhsuk-main-wrapper",
           role = "main",
           nhs_navlistPanel(
