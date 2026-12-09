@@ -883,7 +883,7 @@ review_md_diff <- function(snap_dir = "review_md/", snaps_dir = "inst/review/tes
     })
 
     update_cases <- function() {
-      handled[[i()]] <<- TRUE
+      handled[[i()]] <<- TRUE # Exclude Linting TODO: refactor to use env, not <<-
       i <- next_case()
 
       shiny::updateSelectInput(
