@@ -5,9 +5,10 @@ $(document).ready(function () {
   });
   
   // Remove aria attributes from anchor tags to prevent accessibility issues
+  // ignoring cases such as navlistPanels where the attribute is required
   var observer = new MutationObserver(function(mutations) {
     mutations.forEach(function(mutation) {
-      if (mutation.type === "attributes") {
+      if (mutation.type === "attributes" && mutation.attributeName !== "aria-selected" && !mutation.target.matches('[role="tab"]')) {
         mutation.target.removeAttribute("aria-selected");
       }
     })
