@@ -29,29 +29,18 @@ Depends:
     R (>= 4.1)
 Imports: 
     config,
-    diffviewer,
     dplyr,
     glue,
     golem,
     highcharter,
     htmltools,
     magrittr,
-    methods,
     nhsbsaR,
-    officedown,
-    officer,
-    purrr,
     rlang,
-    rmarkdown,
     scrollytell,
     shiny,
     shinyjs,
-    testthat (>= 3.0.0),
-    tidyr,
-    utils,
-    withr,
-    xml2,
-    yaml
+    utils
 Suggests:
     knitr,
     pkgload,
@@ -63,6 +52,6 @@ Remotes:
     statistiekcbs/scrollytell
 Encoding: UTF-8
 LazyData: true
-RoxygenNote: 7.3.3
 VignetteBuilder: knitr
 Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.2

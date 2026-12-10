@@ -1,7 +1,7 @@
 #' h1_tabstop
 #'
 #' @param heading Heading text
-#' @inheritDotParams shiny::h1
+#' @param ... Additional arguments passed to [shiny::h1()]
 #' @param tabindex Number for tabindex, default 0
 #'
 #' @return HTML
@@ -19,7 +19,7 @@ h1_tabstop <- function(heading, ..., tabindex = 0) {
 #' h2_tabstop
 #'
 #' @param heading Heading text
-#' @inheritDotParams shiny::h1
+#' @param ... Additional arguments passed to [shiny::h2()]
 #' @param tabindex Number for tabindex, default 0
 #'
 #' @return HTML
@@ -37,7 +37,7 @@ h2_tabstop <- function(heading, ..., tabindex = 0) {
 #' h3_tabstop
 #'
 #' @param heading Heading text
-#' @inheritDotParams shiny::h1
+#' @param ... Additional arguments passed to [shiny::h3()]
 #' @param tabindex Number for tabindex, default 0
 #'
 #' @return HTML
@@ -55,7 +55,7 @@ h3_tabstop <- function(heading, ..., tabindex = 0) {
 #' h4_tabstop
 #'
 #' @param heading Heading text
-#' @inheritDotParams shiny::h1
+#' @param ... Additional arguments passed to [shiny::h4()]
 #' @param tabindex Number for tabindex, default 0
 #'
 #' @return HTML
@@ -73,7 +73,7 @@ h4_tabstop <- function(heading, ..., tabindex = 0) {
 #' h5_tabstop
 #'
 #' @param heading Heading text
-#' @inheritDotParams shiny::h1
+#' @param ... Additional arguments passed to [shiny::h5()]
 #' @param tabindex Number for tabindex, default 0
 #'
 #' @return HTML
@@ -91,7 +91,7 @@ h5_tabstop <- function(heading, ..., tabindex = 0) {
 #' h6_tabstop
 #'
 #' @param heading Heading text
-#' @inheritDotParams shiny::h1
+#' @param ... Additional arguments passed to [shiny::h6()]
 #' @param tabindex Number for tabindex, default 0
 #'
 #' @return HTML

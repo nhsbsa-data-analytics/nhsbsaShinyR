@@ -9,11 +9,7 @@ h4_tabstop(heading, ..., tabindex = 0)
 \arguments{
 \item{heading}{Heading text}
 
-\item{...}{
-  Arguments passed on to \code{\link[shiny:reexports]{shiny::h1}}
-  \describe{
-    \item{\code{}}{}
-  }}
+\item{...}{Additional arguments passed to [shiny::h4()]}
 
 \item{tabindex}{Number for tabindex, default 0}
 }

@@ -3,14 +3,12 @@
 export("%>%")
 export(accessible_action_link)
 export(accessible_radio_buttons)
-export(gen_template_doc)
 export(h1_tabstop)
 export(h2_tabstop)
 export(h3_tabstop)
 export(h4_tabstop)
 export(h5_tabstop)
 export(h6_tabstop)
-export(md_to_word)
 export(nhs_card)
 export(nhs_card_tabstop)
 export(nhs_footer)
@@ -21,18 +19,17 @@ export(nhs_header)
 export(nhs_navlistPanel)
 export(nhs_selectInput)
 export(nhs_selectizeInput)
-export(review_md)
-export(review_md_diff)
-export(review_md_dir)
 export(run_app)
-export(update_md)
-export(word_to_md)
 import(shiny)
-importFrom(golem,activate_js)
-importFrom(golem,add_resource_path)
-importFrom(golem,bundle_resources)
-importFrom(golem,favicon)
-importFrom(golem,with_golem_options)
+importFrom(golem,
+  activate_js,
+  add_resource_path,
+  bundle_resources,
+  favicon,
+  with_golem_options
+)
 importFrom(magrittr,"%>%")
-importFrom(rlang,":=")
-importFrom(rlang,.data)
+importFrom(rlang,
+  ":=",
+  .data
+)

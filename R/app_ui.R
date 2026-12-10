@@ -26,14 +26,6 @@ app_ui <- function(request) {
             well = FALSE,
             widths = c(3, 9),
             tabPanel(
-              title = "Markdown cheat sheet",
-              mod_markdown_example_ui("markdown_cheat_sheet_example")
-            ),
-            tabPanel(
-              title = "Another markdown page",
-              mod_link_and_dynamic_text_example_ui("internal_link_example")
-            ),
-            tabPanel(
               title = "Charts",
               mod_chart_example_ui("chart_example")
             ),
