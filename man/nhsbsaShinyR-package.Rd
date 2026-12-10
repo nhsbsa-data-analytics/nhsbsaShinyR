@@ -11,6 +11,11 @@ Template used for NHSBSA Data Science and Advanced Analytics \{shiny\} apps.
 \author{
 \strong{Maintainer}: DALL \email{dall@nhsbsa.nhs.uk}
 
+Authors:
+\itemize{
+  \item DALL \email{dall@nhsbsa.nhs.uk}
+}
+
 Other contributors:
 \itemize{
   \item Adam Ivison [contributor]
